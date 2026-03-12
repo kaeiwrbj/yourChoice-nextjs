@@ -1,0 +1,39 @@
+/* Location.module.css */
+.locationBlock {
+  text-align: center;
+  margin-bottom: 80px;
+}
+
+.locationBlock h3 {
+  font-size: 1.8rem;
+  font-weight: normal;
+  margin-bottom: 10px;
+}
+
+.redText {
+  color: #a32a29; /* Deep red color from the screenshot */
+  margin: 5px 0;
+  font-size: 1.1rem;
+}
+
+.btnGroup {
+  margin-top: 25px;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.btn {
+  background: transparent;
+  border: 1px solid #000;
+  padding: 12px 40px;
+  cursor: pointer;
+  font-size: 12px;
+  letter-spacing: 1px;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #000;
+  color: #fff;
+}

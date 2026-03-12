@@ -1,0 +1,11 @@
+body {
+  background-color: red !important;
+  margin: 0;
+  font-family: 'Times New Roman', Times, serif; /* Or a Google Font like Playfair Display */
+  -webkit-font-smoothing: antialiased;
+  color: #333;
+}
+
+* {
+  box-sizing: border-box;
+}
